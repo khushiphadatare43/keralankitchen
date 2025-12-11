@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kerala Food Menu</title>
+
+<style>
+    body {
+        background: #f2f2f2;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+    }
+
+    h2 {
+        text-align: center;
+        color: #333;
+    }
+
+    /* Search Bar */
+    .search-box {
+        width: 100%;
+        max-width: 500px;
+        margin: 20px auto;
+        display: flex;
+    }
+
+    .search-box input {
+        width: 100%;
+        padding: 12px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 16px;
+    }
+
+    /* Grid for food items */
+    .menu-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    /* Food Card */
+    .item {
+        background: white;
+        padding: 12px;
+        border-radius: 10px;
+        text-align: center;
+        box-shadow: 0 0 8px rgba(0,0,0,0.2);
+    }
+
+    .item img {
+        width: 100%;
+        height: 160px;
+        border-radius: 10px;
+        object-fit: cover;
+    }
+
+    .item h3 {
+        margin: 10px 0 5px;
+        font-size: 18px;
+        color: #333;
+    }
+
+    .price {
+        color: #ff6600;
+        font-weight: bold;
+        font-size: 17px;
+    }
+</style>
+
+</head>
+<body>
+
+<h2>South Indian Kerala Menu</h2>
+
+<!-- Search Bar -->
+<div class="search-box">
+    <input type="text" placeholder="Search food...">
+</div>
+
+<!-- Menu Items -->
+<div class="menu-container">
+
+    <!-- item 1 -->
+    <div class="item">
+        <img src="images/appam.jpg" alt="Appam">
+        <h3>Appam</h3>
+        <p class="price">₹80</p>
+    </div>
+
+    <!-- item 2 -->
+    <div class="item">
+        <img src="images/puttu.jpg" alt="Puttu">
+        <h3>Puttu & Kadala</h3>
+        <p class="price">₹120</p>
+    </div>
+
+    <!-- item 3 -->
+    <div class="item">
+        <img src="images/idiyappam.jpg" alt="Idiyappam">
+        <h3>Idiyappam</h3>
+        <p class="price">₹90</p>
+    </div>
+
+    <!-- item 4 -->
+    <div class="item">
+        <img src="images/malabar_parotta.jpg" alt="Parotta">
+        <h3>Malabar Parotta</h3>
+        <p class="price">₹60</p>
+    </div>
+
+    <!-- item 5 -->
+    <div class="item">
+        <img src="images/sambar_rice.jpg" alt="Sambar Rice">
+        <h3>Sambar Rice</h3>
+        <p class="price">₹110</p>
+    </div>
+
+    <!-- item 6 -->
+    <div class="item">
+        <img src="images/veg_thali.jpg" alt="Veg Thali">
+        <h3>Kerala Veg Thali</h3>
+        <p class="price">₹150</p>
+    </div>
+
+    <!-- item 7 -->
+    <div class="item">
+        <img src="images/chicken_roast.jpg" alt="Chicken Roast">
+        <h3>Kerala Chicken Roast</h3>
+        <p class="price">₹180</p>
+    </div>
+
+    <!-- item 8 -->
+    <div class="item">
+        <img src="images/fish_curry.jpg" alt="Fish Curry">
+        <h3>Kerala Fish Curry</h3>
+        <p class="price">₹200</p>
+    </div>
+
+</div>
+
+</body>
+</html>

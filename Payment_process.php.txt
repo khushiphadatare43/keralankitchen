@@ -1,0 +1,30 @@
+<?php
+$servername = "localhost";
+$username = "root";
+$password = "";
+$dbname = "keralan_kitchen";
+
+// Database Connection
+$conn = new mysqli($servername, $username, $password, $dbname);
+
+if ($conn->connect_error) {
+    die("Connection Failed: " . $conn->connect_error);
+}
+
+$order_id = $_POST['order_id'];
+$fullname = $_POST['fullname'];
+$amount = $_POST['amount'];
+$payment_mode = $_POST['payment_mode'];
+$transaction_id = $_POST['transaction_id'];
+
+$sql = "INSERT INTO payment (order_id, fullname, amount, payment_mode, transaction_id)
+        VALUES ('$order_id', '$fullname', '$amount', '$payment_mode', '$transaction_id')";
+
+if ($conn->query($sql) === TRUE) {
+    echo "Payment Successful!";
+} else {
+    echo "Error: " . $conn->error;
+}
+
+$conn->close();
+?>

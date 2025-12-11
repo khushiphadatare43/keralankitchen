@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kerlian Kitchen Delivery | Contact Us</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f9f9f9;
+        }
+
+        /* Header */
+        header {
+            background: #ff4d4d;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+            letter-spacing: 1px;
+        }
+
+        /* Page container */
+        .contact-container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 40px auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            flex: 1;
+            min-width: 320px;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .contact-form h2 {
+            margin-top: 0;
+            color: #333;
+        }
+
+        .contact-form label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+            color: #444;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        .contact-form textarea {
+            height: 150px;
+            resize: vertical;
+        }
+
+        .contact-form button {
+            background: #ff4d4d;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            width: 100%;
+        }
+
+        .contact-form button:hover {
+            background: #e63e3e;
+        }
+
+        /* Contact Info */
+        .contact-info {
+            flex: 1;
+            min-width: 300px;
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .contact-info h2 {
+            margin-top: 0;
+            color: #333;
+        }
+
+        .contact-info p {
+            margin: 12px 0;
+            font-size: 16px;
+            color: #555;
+        }
+
+        .contact-info p span {
+            font-weight: bold;
+            color: #000;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 40px;
+            background: #222;
+            color: #ddd;
+            padding: 15px;
+            text-align: center;
+        }
+
+        footer small {
+            color: #bbb;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Kerlian Kitchen Delivery - Contact Us</h1>
+    </header>
+
+    <!-- Contact Section -->
+    <div class="contact-container">
+
+        <!-- Contact Form -->
+        <div class="contact-form">
+            <h2>Send Us a Message</h2>
+
+            <form action="#" method="POST">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone" placeholder="Enter your phone number">
+
+                <label for="message">Your Message</label>
+                <textarea id="message" placeholder="Type your message..." required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+            <h2>Our Contact Details</h2>
+            <p><span>📍 Address:</span> 123 Kerlian Street, Food City, FL 44556</p>
+            <p><span>📞 Phone:</span> +1 555 789 1234</p>
+            <p><span>📧 Email:</span> support@kerliankitchen.com</p>
+            <p><span>🕒 Working Hours:</span><br>
+                Monday – Saturday: 9:00 AM – 11:00 PM<br>
+                Sunday: 11:00 AM – 9:00 PM
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <small>© 2025 Kerlian Kitchen Delivery. All rights reserved.</small>
+    </footer>
+
+</body>
+</html>

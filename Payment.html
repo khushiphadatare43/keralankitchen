@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Payment Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            padding: 40px;
+        }
+        .container {
+            width: 420px;
+            background: white;
+            padding: 25px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .btn {
+            width: 100%;
+            padding: 12px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Payment Details</h2>
+
+    <form action="payment_process.php" method="POST">
+
+        <label>Order ID</label>
+        <input type="text" name="order_id" required>
+
+        <label>Full Name</label>
+        <input type="text" name="fullname" required>
+
+        <label>Total Amount</label>
+        <input type="number" name="amount" required>
+
+        <label>Payment Mode</label>
+        <select name="payment_mode" id="paymentMode" required>
+            <option value="UPI">UPI</option>
+            <option value="Credit Card">Credit Card</option>
+            <option value="Debit Card">Debit Card</option>
+            <option value="Net Banking">Net Banking</option>
+            <option value="Cash on Delivery">Cash on Delivery</option>
+        </select>
+
+        <label>Transaction ID (If Online)</label>
+        <input type="text" name="transaction_id" placeholder="Optional">
+
+        <button type="submit" class="btn">Pay Now</button>
+
+    </form>
+</div>
+
+</body>
+</html>

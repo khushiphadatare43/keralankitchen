@@ -1,0 +1,38 @@
+<?php
+// 1️⃣ Database Connection
+$servername = "localhost";
+$username = "root";      // XAMPP default
+$password = "";          // XAMPP default
+$dbname = "keralan_kitchen";  // Database नाव
+
+$conn = mysqli_connect($servername, $username, $password, $dbname);
+
+// Connection check
+if (!$conn) {
+    die("Connection failed: " . mysqli_connect_error());
+}
+
+// 2️⃣ Form Submit Check
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+
+    // Form Data
+    $email = $_POST['email'];
+    $password = $_POST['password'];
+
+    // 3️⃣ SQL Query to check login
+    $sql = "SELECT * FROM users WHERE email='$email' AND password='$password'";
+    $result = mysqli_query($conn, $sql);
+
+    // 4️⃣ Validate Login
+    if (mysqli_num_rows($result) == 1) {
+        // Login Success
+        echo "<script>alert('Login Successful!'); window.location='dashboard.php';</script>";
+    } else {
+        // Login Failed
+        echo "<script>alert('Invalid Email or Password'); window.location='login.html';</script>";
+    }
+}
+
+// Close Connection
+mysqli_close($conn);
+?>

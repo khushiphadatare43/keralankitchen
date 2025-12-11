@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Order Page</title>
+    <style>
+        /* ---------- GLOBAL ---------- */
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #a1c4fd, #c2e9fb); /* हलका blue gradient */
+            padding: 40px;
+        }
+
+        .container {
+            width: 350px; /* form width कमी केली */
+            background: white;
+            padding: 20px; /* padding कमी केली */
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin: 6px 0; /* margin कमी केली */
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #28a745;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #218838;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Place Your Order</h2>
+
+    <form action="order_process.php" method="POST">
+
+        <label>Order ID</label>
+        <input type="text" name="order_id" required>
+
+        <label>Order Name / Product Name</label>
+        <input type="text" name="order_name" required>
+
+        <label>Product Price</label>
+        <input type="number" name="price" required>
+
+        <label>Quantity</label>
+        <input type="number" name="quantity" required>
+
+        <label>Address</label>
+        <input type="text" name="address" required>
+
+        <label>Contact Number</label>
+        <input type="text" name="contact" required>
+
+        <label>Total Amount</label>
+        <input type="number" name="total" required>
+
+        <label>Payment Mode</label>
+        <select name="payment_mode" required>
+            <option value="Cash on Delivery">Cash on Delivery</option>
+            <option value="Online Payment">Online Payment</option>
+            <option value="UPI">UPI</option>
+        </select>
+
+        <button type="submit">Submit Order</button>
+
+    </form>
+</div>
+
+</body>
+</html>
